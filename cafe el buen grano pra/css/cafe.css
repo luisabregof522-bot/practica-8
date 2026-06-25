@@ -1,0 +1,94 @@
+/* RESET */
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+
+.contenedor-principal {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    height: 20px;
+}
+.logo-cafe{
+     width: 120px;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #6b4f3b;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.info-producto {
+    display: flex;
+    flex-direction: column; /* móvil */
+    gap: 20px;
+    max-width: 800px;
+}
+
+
+.imagen-cafe img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.texto-cafe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background: #d4a373;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+footer {
+    background: #6b4f3b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+@media (min-width: 768px) {
+    .info-producto {
+        flex-direction: row; /* cambia a horizontal */
+        align-items: center;
+    }
+
+    .texto-cafe {
+        align-items: flex-start;
+        text-align: left;
+    }
+}
